@@ -1,13 +1,18 @@
+import React from "react";
 import { Composition } from "remotion";
-import { Test } from "./Test";
+import { Story } from "./Story";
+import { cues } from "./subtitles";
+
+export const FPS = 30;
+const duration = Math.ceil((cues[cues.length - 1].end + 1) * FPS);
 
 export const Root: React.FC = () => (
   <Composition
-    id="Test"
-    component={Test}
-    durationInFrames={150}
-    fps={30}
-    width={640}
-    height={360}
+    id="Story"
+    component={Story}
+    durationInFrames={duration}
+    fps={FPS}
+    width={480}
+    height={854}
   />
 );

@@ -1,10 +1,11 @@
 {
-  "name": "remotion-test",
+  "name": "remotion-srt-story",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "studio": "remotion studio",
-    "render": "remotion render src/index.ts Test out/video.mp4"
+    "srt": "node scripts/srt-to-ts.js",
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/srt-to-ts.js && remotion render src/index.ts Story out/video.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.200",
