@@ -6,7 +6,7 @@
     "check": "node scripts/check-sfx.js",
     "srt": "node scripts/srt-to-ts.js",
     "studio": "node scripts/srt-to-ts.js && remotion studio src/index.ts",
-    "render": "node scripts/check-sfx.js && node scripts/srt-to-ts.js && remotion render src/index.ts Story out/video.mp4"
+    "render": "node scripts/check-sfx.js && node scripts/srt-to-ts.js && remotion render src/index.ts Story out/video.mp4 --scale=1.5"
   },
   "dependencies": {
     "@remotion/cli": "4.0.200",

@@ -3,7 +3,7 @@ import { AbsoluteFill, Easing, interpolate } from "remotion";
 
 export const FPS = 30;
 export const W = 480;
-export const H = 854;
+export const H = 852;
 
 export const rand = (n: number) => {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
