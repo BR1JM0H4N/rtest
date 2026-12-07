@@ -1,0 +1,270 @@
+{
+ "dir": "sfx",
+ "items": [
+  {
+   "file": "UI/sci_fi_select.wav",
+   "at": 0.1,
+   "vol": 0.5
+  },
+  {
+   "file": "Other/impact_heavy_dull.wav",
+   "at": 2.4,
+   "vol": 0.8
+  },
+  {
+   "file": "UI/synth_shut_down.wav",
+   "at": 2.4,
+   "vol": 0.5
+  },
+  {
+   "file": "Other/whoosh_2.wav",
+   "at": 4.2,
+   "vol": 0.4
+  },
+  {
+   "file": "UI/pop_1.wav",
+   "at": 4.2,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 4.6,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_3.wav",
+   "at": 5.0,
+   "vol": 0.5
+  },
+  {
+   "file": "Other/record_scratch.wav",
+   "at": 6.8,
+   "vol": 0.6
+  },
+  {
+   "file": "Other/impact_heavy_dull_2.wav",
+   "at": 9.0,
+   "vol": 0.8
+  },
+  {
+   "file": "Other/impact_heavy_dull_2.wav",
+   "at": 9.9,
+   "vol": 0.8
+  },
+  {
+   "file": "Other/stone_rumble.wav",
+   "at": 11.8,
+   "vol": 0.35
+  },
+  {
+   "file": "Other/whoosh_1.wav",
+   "at": 16.6,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_1.wav",
+   "at": 16.9,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 17.6,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_3.wav",
+   "at": 18.3,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 19.0,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/select_1.wav",
+   "at": 20.0,
+   "vol": 0.4
+  },
+  {
+   "file": "UI/select_2.wav",
+   "at": 20.4,
+   "vol": 0.4
+  },
+  {
+   "file": "UI/select_3.wav",
+   "at": 20.8,
+   "vol": 0.4
+  },
+  {
+   "file": "UI/select_4.wav",
+   "at": 21.2,
+   "vol": 0.4
+  },
+  {
+   "file": "UI/sci_fi_hover_high.wav",
+   "at": 23.85,
+   "vol": 0.5
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 23.2,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 23.8,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 24.4,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 25.0,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 25.6,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 26.2,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 26.8,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/sci_fi_confirm.wav",
+   "at": 26.6,
+   "vol": 0.6
+  },
+  {
+   "file": "UI/sci_fi_hover.wav",
+   "at": 30.3,
+   "vol": 0.45
+  },
+  {
+   "file": "UI/toggle_off.wav",
+   "at": 34.6,
+   "vol": 0.6
+  },
+  {
+   "file": "Other/ghost_long.wav",
+   "at": 35.95,
+   "vol": 0.4
+  },
+  {
+   "file": "Other/whoosh_1.wav",
+   "at": 36.1,
+   "vol": 0.3
+  },
+  {
+   "file": "Weapons/sword_slice.wav",
+   "at": 38.5,
+   "vol": 0.7
+  },
+  {
+   "file": "UI/pop_3.wav",
+   "at": 39.5,
+   "vol": 0.6
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 39.7,
+   "vol": 0.6
+  },
+  {
+   "file": "Other/stone_rumble.wav",
+   "at": 41.5,
+   "vol": 0.5
+  },
+  {
+   "file": "Environment/air_burst.wav",
+   "at": 43.3,
+   "vol": 0.7
+  },
+  {
+   "file": "Items/coins_gather_medium.wav",
+   "at": 46.9,
+   "vol": 0.5
+  },
+  {
+   "file": "Musical Effects/music_box_chime_quick.wav",
+   "at": 47.0,
+   "vol": 0.6
+  },
+  {
+   "file": "Other/socket_switch_off.wav",
+   "at": 49.6,
+   "vol": 0.7
+  },
+  {
+   "file": "UI/pop_1.wav",
+   "at": 51.4,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 51.68,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_3.wav",
+   "at": 51.96,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 52.24,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_1.wav",
+   "at": 52.52,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_2.wav",
+   "at": 52.8,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_3.wav",
+   "at": 53.08,
+   "vol": 0.35
+  },
+  {
+   "file": "UI/pop_4.wav",
+   "at": 53.36,
+   "vol": 0.35
+  },
+  {
+   "file": "Other/sweep_quick_1.wav",
+   "at": 54.5,
+   "vol": 0.6
+  },
+  {
+   "file": "Musical Effects/harpsichord_mystery.wav",
+   "at": 56.2,
+   "vol": 0.6
+  },
+  {
+   "file": "Other/impact_heavy_dull.wav",
+   "at": 56.2,
+   "vol": 0.6
+  },
+  {
+   "file": "Other/ghost_long.wav",
+   "at": 56.3,
+   "vol": 0.3
+  }
+ ]
+}
