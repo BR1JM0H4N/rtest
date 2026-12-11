@@ -1,74 +1,45 @@
 1
-00:00:00,040 --> 00:00:05,959
-What if shutting down a piracy website
-actually made piracy harder to destroy?
+00:00:00,080 --> 00:00:03,500
+Have you ever wondered why good people
+become cruel?
 
 2
-00:00:06,780 --> 00:00:07,780
-Sounds crazy, right?
+00:00:03,820 --> 00:00:07,240
+A man can spend his entire life protecting
+others,
 
 3
-00:00:08,300 --> 00:00:10,519
-Remember Z Library and MP3 Skull?
+00:00:07,320 --> 00:00:10,040
+only to discover that when he needs
+saving,
 
 4
-00:00:11,620 --> 00:00:15,840
-When major piracy websites faced
-shutdowns, something unexpected happened.
+00:00:10,120 --> 00:00:11,420
+nobody comes.
 
 5
-00:00:16,540 --> 00:00:22,763
-Users migrated, alternatives emerged,
-and digital archives continued to survive.
+00:00:11,520 --> 00:00:14,180
+And when that man finally stops caring,
 
 6
-00:00:23,843 --> 00:00:25,623
-Now, here's where things get interesting.
+00:00:14,260 --> 00:00:17,140
+the same people who abandoned him call him
+a monster.
 
 7
-00:00:26,543 --> 00:00:29,843
-Anna's archive represents
-a fascinating approach:
+00:00:19,220 --> 00:00:25,100
+You see, the world has a peculiar habit of
+creating the very monsters it claims
 
 8
-00:00:30,263 --> 00:00:34,642
-preserving information across distributed
-archives rather than relying on just one
+00:00:25,180 --> 00:00:26,180
+to despise.
 
 9
-00:00:34,643 --> 00:00:35,643
-website.
+00:00:26,900 --> 00:00:32,480
+and perhaps the greatest cruelty of all is
+expecting a man to remain good in a world
 
 10
-00:00:35,983 --> 00:00:37,883
-It's almost like the mythical Hydra.
-
-11
-00:00:38,506 --> 00:00:40,246
-Cut off one head, and more appear.
-
-12
-00:00:41,366 --> 00:00:43,166
-The more pressure these networks face,
-
-13
-00:00:43,266 --> 00:00:46,105
-the greater the incentive
-to become decentralized.
-
-14
-00:00:46,866 --> 00:00:48,126
-So here's the million-dollar question.
-
-15
-00:00:48,926 --> 00:00:50,346
-You can shut down a website,
-
-16
-00:00:50,926 --> 00:00:54,945
-but can you erase information
-once the internet has copied it?
-
-17
-00:00:56,146 --> 00:00:58,126
-That is the Hydra effect.
+00:00:32,560 --> 00:00:33,920
+that punished him for it.

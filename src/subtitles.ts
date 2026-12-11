@@ -1,78 +1,53 @@
 export type Cue = { start: number; end: number; text: string };
 export const cues: Cue[] = [
   {
-    "start": 0.04,
-    "end": 5.959,
-    "text": "What if shutting down a piracy website actually made piracy harder to destroy?"
+    "start": 0.08,
+    "end": 3.5,
+    "text": "Have you ever wondered why good people become cruel?"
   },
   {
-    "start": 6.78,
-    "end": 7.78,
-    "text": "Sounds crazy, right?"
+    "start": 3.82,
+    "end": 7.24,
+    "text": "A man can spend his entire life protecting others,"
   },
   {
-    "start": 8.3,
-    "end": 10.519,
-    "text": "Remember Z Library and MP3 Skull?"
+    "start": 7.32,
+    "end": 10.04,
+    "text": "only to discover that when he needs saving,"
   },
   {
-    "start": 11.62,
-    "end": 15.84,
-    "text": "When major piracy websites faced shutdowns, something unexpected happened."
+    "start": 10.12,
+    "end": 11.42,
+    "text": "nobody comes."
   },
   {
-    "start": 16.54,
-    "end": 22.763,
-    "text": "Users migrated, alternatives emerged, and digital archives continued to survive."
+    "start": 11.52,
+    "end": 14.18,
+    "text": "And when that man finally stops caring,"
   },
   {
-    "start": 23.843,
-    "end": 25.623,
-    "text": "Now, here's where things get interesting."
+    "start": 14.26,
+    "end": 17.14,
+    "text": "the same people who abandoned him call him a monster."
   },
   {
-    "start": 26.543,
-    "end": 29.843,
-    "text": "Anna's archive represents a fascinating approach:"
+    "start": 19.22,
+    "end": 25.1,
+    "text": "You see, the world has a peculiar habit of creating the very monsters it claims"
   },
   {
-    "start": 30.263,
-    "end": 35.643,
-    "text": "preserving information across distributed archives rather than relying on just one website."
+    "start": 25.18,
+    "end": 26.18,
+    "text": "to despise."
   },
   {
-    "start": 35.983,
-    "end": 37.883,
-    "text": "It's almost like the mythical Hydra."
+    "start": 26.9,
+    "end": 32.48,
+    "text": "and perhaps the greatest cruelty of all is expecting a man to remain good in a world"
   },
   {
-    "start": 38.506,
-    "end": 40.246,
-    "text": "Cut off one head, and more appear."
-  },
-  {
-    "start": 41.366,
-    "end": 46.105,
-    "text": "The more pressure these networks face, the greater the incentive to become decentralized."
-  },
-  {
-    "start": 46.866,
-    "end": 48.126,
-    "text": "So here's the million-dollar question."
-  },
-  {
-    "start": 48.926,
-    "end": 50.346,
-    "text": "You can shut down a website,"
-  },
-  {
-    "start": 50.926,
-    "end": 54.945,
-    "text": "but can you erase information once the internet has copied it?"
-  },
-  {
-    "start": 56.146,
-    "end": 58.126,
-    "text": "That is the Hydra effect."
+    "start": 32.56,
+    "end": 33.92,
+    "text": "that punished him for it."
   }
 ];

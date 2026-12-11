@@ -14,7 +14,7 @@ const parsed = raw.trim().split(/\n\s*\n/).map((block) => {
 const cues = [];
 for (const c of parsed) {
   const last = cues[cues.length - 1];
-  if (last && c.start - last.end < 0.15) {
+  if (last && c.start - last.end < 0.02) {
     last.end = c.end;
     last.text += " " + c.text;
   } else cues.push({ ...c });
